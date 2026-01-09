@@ -1,0 +1,68 @@
+# ============================================
+# Pronunciation Assistant - Dependencies
+# ============================================
+# Updated for Wav2Vec2 + ResNet implementation
+# No fairseq required!
+
+# Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Speech Recognition (HuggingFace)
+transformers>=4.30.0
+datasets>=2.14.0
+accelerate>=0.20.0
+
+# Computer Vision
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+
+# Audio Processing
+sounddevice>=0.4.6
+librosa>=0.10.0
+scipy>=1.11.0
+
+# Pronunciation Scoring
+jiwer>=3.0.0  # Word Error Rate calculation
+editdistance>=0.6.0  # Edit distance calculation
+
+# Utilities
+numpy>=1.24.0
+tqdm>=4.65.0  # Progress bars
+Pillow>=10.0.0  # Image processing
+
+# Optional: Phoneme Analysis
+# phonemizer>=3.2.0  # Uncomment for advanced phoneme features
+# espeak-ng  # Required by phonemizer (system package)
+
+# Optional: UI (Future)
+# streamlit>=1.28.0  # Uncomment for web interface
+
+# Optional: Visualization
+# matplotlib>=3.7.0
+# seaborn>=0.12.0
+# pandas>=2.0.0
+
+# Development (Optional)
+# pytest>=7.4.0
+# black>=23.0.0
+# flake8>=6.0.0
+
+# ============================================
+# Installation Notes:
+# ============================================
+#
+# Windows (Recommended):
+#   1. Install Anaconda
+#   2. Run: setup_windows.bat
+#   3. Done!
+#
+# Linux/WSL:
+#   1. conda create -n pronunciation python=3.12 -y
+#   2. conda activate pronunciation
+#   3. conda install pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch -c nvidia -y
+#   4. pip install -r requirements.txt
+#
+# Note: PyTorch should be installed via conda for CUDA support
+# The setup_windows.bat script handles this automatically
